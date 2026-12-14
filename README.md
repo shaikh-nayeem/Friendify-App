@@ -1,2 +1,1 @@
-# Friendify-App
-My University Final Year Project Which Requirement to use Android Studio to Create a Mobile App.
+Final-year project: Android social app built with Android Studio (Java).
