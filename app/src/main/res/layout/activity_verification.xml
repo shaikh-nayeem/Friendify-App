@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/bg_pink"
+    android:gravity="center_horizontal"
+    android:padding="24dp">
+
+    <!-- Title -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/verify_your_profile"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:layout_marginTop="60dp"
+        android:layout_marginBottom="40dp"/>
+
+    <!-- Step 1 -->
+    <TextView
+        android:id="@+id/btnEmail"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="@string/verification_step_1"
+        android:textColor="@color/white"
+        android:background="@drawable/black_round_btn"
+        android:gravity="center_vertical"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:textSize="18sp"
+        android:layout_marginBottom="20dp"
+        android:clickable="true"
+        android:focusable="true"/>
+
+    <!-- Step 2 -->
+    <TextView
+        android:id="@+id/btnSelfie"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="@string/verification_step_2"
+        android:textColor="@color/white"
+        android:background="@drawable/black_round_btn"
+        android:gravity="center_vertical"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:textSize="18sp"
+        android:layout_marginBottom="40dp"
+        android:clickable="true"
+        android:focusable="true"/>
+
+    <!-- Next Button -->
+    <Button
+        android:id="@+id/btnNext"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="@string/next"
+        android:textColor="@color/white"
+        android:textStyle="bold"
+        android:backgroundTint="@color/black"
+        android:textAllCaps="false"/>
+
+</LinearLayout>

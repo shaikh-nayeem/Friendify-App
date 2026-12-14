@@ -1,0 +1,19 @@
+*.iml
+.gradle/
+.kotlin/
+.idea/
+build/
+captures/
+.externalNativeBuild
+.cxx
+.DS_Store
+local.properties
+
+# Release files and signing keys
+*.apk
+*.aab
+*.jks
+*.keystore
+
+# Firebase config holds the project's API key: each developer adds their own
+google-services.json

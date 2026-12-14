@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#fce4ec">
+
+    <!-- Top colorful blur area with indicators -->
+    <RelativeLayout
+        android:id="@+id/topHeader"
+        android:layout_width="match_parent"
+        android:layout_height="60dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="4dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:orientation="horizontal"
+            android:weightSum="3">
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="#00FF00"
+                android:layout_marginEnd="4dp"/>
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="#FFFFFF"
+                android:layout_marginEnd="4dp"/>
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="#FFFFFF"/>
+        </LinearLayout>
+
+        <ImageView
+            android:id="@+id/btnMenu"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:layout_alignParentEnd="true"
+            android:layout_alignParentBottom="true"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="4dp"
+            android:src="@drawable/ic_menu"
+            app:tint="#FF4081" />
+    </RelativeLayout>
+
+    <!-- Main Card with Yellow Border -->
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/cardProfile"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/topHeader"
+        android:layout_above="@id/buttonLayout"
+        android:layout_marginStart="10dp"
+        android:layout_marginEnd="10dp"
+        app:cardCornerRadius="0dp"
+        app:strokeColor="#FFD700"
+        app:strokeWidth="4dp"
+        app:cardElevation="0dp">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <ImageView
+                android:id="@+id/profileImage"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="centerCrop"
+                android:src="@drawable/alisha"
+                android:contentDescription="Alisha Profile"/>
+
+        </RelativeLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- Buttons Row -->
+    <LinearLayout
+        android:id="@+id/buttonLayout"
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:layout_above="@id/bottomNav"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <!-- Dislike (X) -->
+        <ImageButton
+            android:id="@+id/btnDislike"
+            android:layout_width="75dp"
+            android:layout_height="75dp"
+            android:layout_marginEnd="24dp"
+            android:background="@drawable/circle_purple"
+            android:backgroundTint="#311B92"
+            android:padding="18dp"
+            android:scaleType="centerInside"
+            android:src="@drawable/ic_close"
+            app:tint="#FF00FF" />
+
+        <!-- Star -->
+        <ImageButton
+            android:id="@+id/btnStar"
+            android:layout_width="65dp"
+            android:layout_height="65dp"
+            android:layout_marginEnd="24dp"
+            android:background="@drawable/circle_purple"
+            android:backgroundTint="#1A237E"
+            android:padding="15dp"
+            android:scaleType="centerInside"
+            android:src="@drawable/ic_star"
+            app:tint="#5C6BC0" />
+
+        <!-- Like (Heart) -->
+        <ImageView
+            android:id="@+id/btnLike"
+            android:layout_width="85dp"
+            android:layout_height="85dp"
+            android:src="@drawable/ic_heart"
+            app:tint="#7CFF00" />
+
+    </LinearLayout>
+
+    <!-- Bottom Navigation Bar -->
+    <LinearLayout
+        android:id="@+id/bottomNav"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_alignParentBottom="true"
+        android:background="#FF5252"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:id="@+id/navHome"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:layout_margin="14dp"
+            android:src="@drawable/ic_home"
+            app:tint="#212121" />
+
+        <ImageView
+            android:id="@+id/navExplore"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:layout_margin="14dp"
+            android:src="@drawable/ic_explore"
+            app:tint="#212121" />
+
+        <ImageView
+            android:id="@+id/navChat"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:layout_margin="14dp"
+            android:src="@drawable/ic_chat"
+            app:tint="#212121" />
+
+        <ImageView
+            android:id="@+id/navNotification"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:layout_margin="14dp"
+            android:src="@drawable/ic_notification"
+            app:tint="#212121" />
+
+        <ImageView
+            android:id="@+id/navProfile"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:layout_margin="14dp"
+            android:src="@drawable/ic_profile"
+            app:tint="#212121" />
+    </LinearLayout>
+
+</RelativeLayout>

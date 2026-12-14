@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#fce4ec"> <!-- Light pinkish background for the whole page -->
+
+    <!-- Top Story-like Indicators -->
+    <LinearLayout
+        android:id="@+id/storyIndicators"
+        android:layout_width="match_parent"
+        android:layout_height="4dp"
+        android:orientation="horizontal"
+        android:layout_marginTop="16dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:weightSum="3">
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="#00FF00"
+            android:layout_marginEnd="4dp"/>
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="#FFFFFF"
+            android:layout_marginEnd="4dp"/>
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="#FFFFFF"/>
+    </LinearLayout>
+
+    <!-- Main Profile Card -->
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/profileCard"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/storyIndicators"
+        android:layout_above="@id/buttonLayout"
+        android:layout_margin="12dp"
+        app:cardCornerRadius="0dp"
+        app:strokeColor="#FFD700"
+        app:strokeWidth="3dp"
+        app:cardElevation="0dp">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <!-- Menu Icon (Top Right) -->
+            <ImageView
+                android:id="@+id/profileImage"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:contentDescription="Profile Photo"
+                android:scaleType="centerCrop"
+                android:src="@drawable/john" />
+
+            <ImageView
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:layout_alignParentEnd="true"
+                android:layout_marginTop="16dp"
+                android:layout_marginEnd="16dp"
+                android:src="@android:drawable/ic_menu_sort_by_size"
+                app:tint="#FF007F" />
+
+            <!-- Name and Age Overlay -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentBottom="true"
+                android:layout_marginStart="16dp"
+                android:layout_marginBottom="16dp"
+                android:orientation="horizontal"
+                android:gravity="bottom"/>
+        </RelativeLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- Action Buttons at the Bottom -->
+    <LinearLayout
+        android:id="@+id/buttonLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="40dp"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <!-- Dislike Button (Green with Pink X) -->
+        <ImageButton
+            android:id="@+id/btnDislike"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:layout_marginEnd="16dp"
+            android:background="@drawable/circle_green"
+            android:backgroundTint="#7CFC00"
+            android:src="@drawable/ic_close"
+            app:tint="#FF1493"
+            android:scaleType="centerInside"
+            android:padding="20dp"
+            android:contentDescription="Dislike"/>
+
+        <!-- Super Like Button (Dark with Purple Star) -->
+        <ImageButton
+            android:id="@+id/btnStar"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:layout_marginEnd="16dp"
+            android:background="@drawable/circle_purple"
+            android:backgroundTint="#2E0854"
+            android:src="@drawable/ic_star"
+            app:tint="#9370DB"
+            android:scaleType="centerInside"
+            android:padding="20dp"
+            android:contentDescription="Super Like"/>
+
+        <!-- Like Button (Pink with Heart) -->
+        <ImageButton
+            android:id="@+id/btnLike"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:background="@drawable/circle_red"
+            android:backgroundTint="#FF4081"
+            android:src="@drawable/ic_heart"
+            app:tint="#FFFFFF"
+            android:scaleType="centerInside"
+            android:padding="20dp"
+            android:contentDescription="Like"/>
+
+    </LinearLayout>
+
+</RelativeLayout>
